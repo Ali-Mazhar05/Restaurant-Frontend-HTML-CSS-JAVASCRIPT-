@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jimmy's Diner</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="./header-img.png" alt="Banner">
+  </header>
+
+  <main id="menu"></main>
+
+  <section id="order" class="hidden">
+    <h3>Your order</h3>
+    <div id="order-items"></div>
+    <p>Total price: $<span id="total">0</span></p>
+    <button id="checkout-btn">Complete order</button>
+  </section>
+
+  <div id="payment-modal" class="hidden">
+    <div class="modal-content">
+      <h3>Enter card details</h3>
+      <form id="payment-form">
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <input type="text" id="card" placeholder="Enter card number" required>
+        <input type="text" id="cvv" placeholder="Enter CVV" required>
+        <button type="submit">Pay</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Complete -->
+  <section id="order-complete" class="hidden">
+    <p id="thankyou"></p>
+  </section>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
